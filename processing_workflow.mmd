@@ -1,0 +1,17 @@
+flowchart TD
+    A["EPID MV cine data (.hnd)"] --> B["HND preparation and image export"]
+    B --> C["Noisy-frame screening"]
+    C --> D["Image enhancement"]
+    D --> E["Chestwall segmentation"]
+    D --> F["Breast-tissue segmentation"]
+    E --> G["Frame-by-frame segmentation matrices"]
+    F --> G
+    G --> H["Reference to first segmented frame"]
+    H --> I["EPID geometry correction to isocentre"]
+    I --> J["Pixel displacement to millimetres"]
+    J --> K["Interpolated motion vector and plots"]
+    K --> L["Fraction-level visualisation"]
+
+    C -. "Known limitation: removed frame positions not retained" .-> M["Potential beam-on time mismatch"]
+    N["Phantom commissioning"] --> O["Static segmentation / amplitude / timing checks"]
+    O --> P["Reported commissioning observations"]
