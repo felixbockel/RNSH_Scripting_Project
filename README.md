@@ -30,7 +30,7 @@ The project explored whether EPID-based cine imaging could be used to assess int
 4. **Motion analysis:** Calculate displacement relative to the first successfully segmented frame.
 5. **Fraction-level review:** Combine and plot results from individual fractions.
 
-See [Project overview](project_overview.md), [Workflow](image_processing_workflow.md), and the [workflow diagram](diagrams/processing_workflow.mmd).
+See [Project overview](project_overview.md), [Workflow](image_processing_workflow.md), and the [workflow diagram](processing_workflow.mmd).
 
 ## Repository structure
 
