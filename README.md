@@ -98,14 +98,14 @@ This repository documentation does not provide a validated clinical operating pr
 
 ## Documentation
 
-- [Project overview](docs/project_overview.md)
-- [Image-processing workflow](docs/image_processing_workflow.md)
-- [Segmentation methodology](docs/segmentation_methodology.md)
-- [Motion analysis](docs/motion_analysis.md)
-- [Commissioning and verification](docs/commissioning_and_verification.md)
-- [Limitations and known issues](docs/limitations_and_known_issues.md)
-- [Software and dependencies](docs/software_and_dependencies.md)
-- [Development roadmap](docs/development_roadmap.md)
+- [Project overview](project_overview.md)
+- [Image-processing workflow](image_processing_workflow.md)
+- [Segmentation methodology](segmentation_methodology.md)
+- [Motion analysis](motion_analysis.md)
+- [Commissioning and verification](commissioning_and_verification.md)
+- [Limitations and known issues](limitations_and_known_issues.md)
+- [Software and dependencies](software_and_dependencies.md)
+- [Development roadmap](development_roadmap.md)
 - [Public repository review](PUBLIC_REPOSITORY_REVIEW.md)
 - [Licence considerations](LICENSE_CHOICE.md)
 
