@@ -76,7 +76,7 @@ These are values reported in the historical commissioning document; they should 
 - IMRT reference-field selection was described as requiring user input.
 - The original software and dependencies are historical; current MATLAB compatibility has not been established.
 
-See [Limitations and known issues](docs/limitations_and_known_issues.md).
+See [Limitations and known issues](limitations_and_known_issues.md).
 
 ## Data privacy and safe use
 
